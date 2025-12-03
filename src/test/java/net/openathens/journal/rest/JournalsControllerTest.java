@@ -21,7 +21,7 @@ class JournalsControllerTest {
     @Test
     void happyPath() throws Exception {
         MvcResult mvcResult =
-            mockMvc.perform(get("/api/v1/journals")).andExpect(status().isOk()).andReturn();
+            mockMvc.perform(get("/api/v1/articles-fetch/all")).andExpect(status().isOk()).andReturn();
 
         String content = mvcResult.getResponse().getContentAsString();
 

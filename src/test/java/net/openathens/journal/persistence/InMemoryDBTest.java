@@ -20,7 +20,7 @@ class InMemoryDBTest {
         List<JournalTO> journalTOS = target.fetchAll();
 
         assertThat(journalTOS.size(), is(3));
-        assertThat(journalTOS.getFirst().getAuthor(), is("Dr. Sarah Thompson"));
+        assertThat(journalTOS.get(0).getAuthor(), is("Dr. Sarah Thompson"));
     }
 
     //TODO: exceptional cases

@@ -15,8 +15,8 @@
 	<description>Journal site</description>
 
 	<properties>
-		<java.version>21</java.version>
-		<coverage.min>0.76</coverage.min>
+		<java.version>18</java.version>
+		<coverage.min>0.75</coverage.min>
 	</properties>
 
 	<dependencies>

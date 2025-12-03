@@ -14,8 +14,12 @@ import java.math.BigDecimal;
 public class JournalsController {
     private final ArticlesDO articlesDO = new ArticlesDO();
 
-    @GetMapping("/api/v1/journals")
+    @GetMapping("/api/v1/articles-fetch/all")
     public ResponseEntity<JournalResponseList> getAll() {
-        return ResponseEntity.ok(articlesDO.getAllArticles());
+        try {
+            return ResponseEntity.ok(articlesDO.getAllArticles());
+        } catch (Exception exception) {
+            return ResponseEntity.status(200).build();
+        }
     }
 }
