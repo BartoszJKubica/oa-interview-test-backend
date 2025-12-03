@@ -16,10 +16,6 @@ public class JournalsController {
 
     @GetMapping("/api/v1/articles-fetch/all")
     public ResponseEntity<JournalResponseList> getAll() {
-        try {
-            return ResponseEntity.ok(articlesDO.getAllArticles());
-        } catch (Exception exception) {
-            return ResponseEntity.status(200).build();
-        }
+        return ResponseEntity.ok(articlesDO.getAllArticles());
     }
 }
