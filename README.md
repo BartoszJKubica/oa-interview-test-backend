@@ -7,8 +7,17 @@ This project loads a set of journals from disk and presents them via an API
 Requires java 18
 
 #### Build:
+
+To fully build the project, follow this command:
 ```
 mvn clean install
+```
+
+on the first run, the OWASP database can take some time to download on your local machine (around 30 minutes), so you
+can skip it temporarily during your development by running:
+
+```
+mvn clean install -Dskip.owasp=true
 ```
 #### Run:
 

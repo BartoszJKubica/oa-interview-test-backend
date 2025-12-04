@@ -17,6 +17,7 @@
 	<properties>
 		<java.version>18</java.version>
 		<coverage.min>0.75</coverage.min>
+        <skip.owasp>false</skip.owasp>
 	</properties>
 
 	<dependencies>
@@ -92,7 +93,8 @@
 				<artifactId>dependency-check-maven</artifactId>
 				<version>12.1.9</version>
 				<configuration>
-					<failBuildOnCVSS>7.2</failBuildOnCVSS>
+                    <skip>${skip.owasp}</skip>
+					<failBuildOnCVSS>7.0</failBuildOnCVSS>
 				</configuration>
 				<executions>
 					<execution>
