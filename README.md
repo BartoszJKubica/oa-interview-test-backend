@@ -30,3 +30,5 @@ mvn spring-boot:run
 ```
 
 Under `localhost:8080/api/v1/articles-fetch/all` you should see a list of all journals.
+
+Under `localhost:8080/api/v1/articles-fetch?search=` you can search for a journal by body.
